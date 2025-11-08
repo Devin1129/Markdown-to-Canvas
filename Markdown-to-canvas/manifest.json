@@ -1,0 +1,12 @@
+{
+	"id": "markdown-to-canvas",
+	"name": "Markdown to Canvas",
+	"version": "10.0.0",
+	"main": "main.js",
+	"minAppVersion": "0.15.0",
+	"description": "Converts Markdown notes into Canvas mind maps.",
+	"author": "Dhruv",
+	"authorUrl": "https://obsidian.md",
+	"fundingUrl": "https://obsidian.md/pricing",
+	"isDesktopOnly": false
+}
